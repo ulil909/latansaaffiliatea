@@ -19,6 +19,13 @@
   <body class="bg-[#F8FAFC] text-slate-900 antialiased selection:bg-[#36504B] selection:text-white">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if (!document.querySelector('meta[name="vite-active"]')) {
+        var s = document.createElement('script');
+        s.src = './gh-pages-fallback.js';
+        document.body.appendChild(s);
+      }
+    </script>
   </body>
 </html>
 

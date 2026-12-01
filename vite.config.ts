@@ -10,6 +10,15 @@ export default defineConfig(() => {
     plugins: [
       react(),
       tailwindcss(),
+      {
+        name: 'inject-vite-active-meta',
+        transformIndexHtml(html: string) {
+          return html.replace(
+            '</head>',
+            '    <meta name="vite-active" content="true" />\n  </head>',
+          );
+        },
+      },
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
