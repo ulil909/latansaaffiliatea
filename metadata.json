@@ -1,0 +1,6 @@
+{
+  "name": "La Tansa Bookstore & Stationery — Katalog Kurasi",
+  "description": "Platform kurasi katalog buku KMI dan souvenir resmi Pondok Modern Darussalam Gontor dari La Tansa Bookstore & Stationery (@tokobuku.latansa).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
